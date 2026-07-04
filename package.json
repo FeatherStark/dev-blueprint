@@ -1,0 +1,11 @@
+{
+  "name": "dev-blueprint",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI coding agent skill for generating new-project development blueprints from reference repositories",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/featherstark/dev-blueprint"
+  }
+}

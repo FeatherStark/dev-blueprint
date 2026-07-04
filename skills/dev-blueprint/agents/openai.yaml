@@ -1,0 +1,4 @@
+interface:
+  display_name: "开发蓝图生成器"
+  short_description: "分析GitHub或本地项目并生成从零开发完整文档套件"
+  default_prompt: "分析这个项目并生成开发计划"

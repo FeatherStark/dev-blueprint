@@ -1,0 +1,19 @@
+{
+  "name": "dev-blueprint",
+  "description": "Generate new-project development blueprints from reference GitHub or local projects",
+  "version": "1.0.0",
+  "author": {
+    "name": "featherstark"
+  },
+  "homepage": "https://github.com/featherstark/dev-blueprint",
+  "repository": "https://github.com/featherstark/dev-blueprint",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "development-plan",
+    "architecture",
+    "documentation",
+    "code-generation",
+    "ai-agent"
+  ]
+}

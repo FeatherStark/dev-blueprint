@@ -1,0 +1,22 @@
+.DS_Store
+*.log
+tmp/
+temp/
+.env
+.env.*
+!.env.example
+
+# Generated analysis outputs
+outputs/
+generated/
+dist/
+
+# Python/tooling caches
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Node/tooling caches
+node_modules/
+.npm/
+.pnpm-store/
