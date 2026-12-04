@@ -1,3 +1,5 @@
+
+
 # Dev Blueprint
 
 An AI coding-agent skill that analyzes a reference GitHub or local project and generates a complete development document set for building a new project from scratch.
@@ -148,6 +150,8 @@ The skill generates this structure for the new project:
 ```
 
 `AGENTS.md` is placed at the generated project root. The numbered Markdown files are placed in `docs/`.
+
+`06数据库设计文档.md` is generated only when the new project uses a database.
 
 ## Repository Structure
 
